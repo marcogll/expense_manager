@@ -1,32 +1,40 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo.svg" width="110" alt="Soul23">
+  <a href="https://soul23.mx">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_wh.png">
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png">
+      <img
+        src="https://raw.githubusercontent.com/marcogll/mg_data_storage/refs/heads/main/soul23/logo/soul23_logo_blk.png"
+        width="110"
+        alt="Soul:23">
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Expense Manager</h1>
 
 <p align="center">
-  Sistema de gestion de gastos con procesamiento de IA 💰
+  Sistema de gestión de gastos con procesamiento de IA y reportes por Telegram.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-3a3a3a?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/OpenAI-3a3a3a?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Telegram-3a3a3a?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
+  <img src="https://img.shields.io/badge/FastAPI-3a3a3a?style=flat-square&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenAI-3a3a3a?style=flat-square&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Telegram-3a3a3a?style=flat-square&logo=telegram&logoColor=white">
 </p>
 
-
-### Ecosistema Contable AI · Telegram Second Brain
-
-> **C.A.R.O.L.** = **C**aptura y **A**nálisis de **R**ecibos con **O**rganización de **L**ibros
-
-Convierte tu grupo de Telegram en una contadora personal automatizada. Envía una foto de tu ticket, una nota de voz o un PDF — Talia confirma, C.A.R.O.L. procesa, n8n registra.
-
-```
-Usuario → [foto / audio / PDF / texto] → Talia → C.A.R.O.L. → n8n → Google Sheets
-```
-
 ---
+
+## Description
+
+Sistema de control de gastos con registro de ingresos y envío de reportes: ecosistema contable con IA, componentes claramente separados (qué hace cada quién), variables de entorno configurables y despliegue por Telegram.
+
+Construido con FastAPI, OpenAI y Python.
 
 ## ✨ ¿Qué hace cada quién?
 
